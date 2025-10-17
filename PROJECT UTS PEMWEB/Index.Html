@@ -1,0 +1,76 @@
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuliner Nusantara</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Apply dark mode immediately to prevent flash
+        if (localStorage.getItem('darkMode') === 'enabled') {
+            document.documentElement.classList.add('dark-mode');
+        }
+    </script>
+</head>
+<body>
+
+    <header>
+        <h1>🍲 Resep Makanan Khas Nusantara 🍲</h1>
+        <p>Jelajahi Kekayaan Rasa Kuliner Tradisional Indonesia</p>
+        <nav>
+            <ul>
+                <li><a href="#top">Beranda</a></li>
+                <li><a href="#feedback">Kritik dan Saran</a></li>
+                <li><a href="tentang-kami.html">Tentang Kami</a></li>
+            </ul>
+        </nav>
+        <button id="dark-mode-toggle">🌙 Dark Mode</button>
+    </header>
+
+    <main>
+        <!-- Modal untuk detail resep -->
+        <div id="recipe-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <h2 id="modal-title"></h2>
+                <img id="modal-image" src="" alt="">
+                <p id="modal-history"></p>
+                <h3>Bahan-bahan:</h3>
+                <ul id="modal-ingredients"></ul>
+                <h3>Cara Membuat:</h3>
+                <div id="modal-instructions"></div>
+            </div>
+        </div>
+
+        <!-- Halaman detail resep -->
+        <div id="recipe-detail" class="hidden">
+            <button id="back-button">Kembali ke Beranda</button>
+            <h2 id="detail-title"></h2>
+            <img id="detail-image" src="" alt="">
+            <p id="detail-history"></p>
+            <h3>Bahan-bahan:</h3>
+            <ul id="detail-ingredients"></ul>
+            <h3>Cara Membuat:</h3>
+            <div id="detail-instructions"></div>
+        </div>
+
+        <div id="recipe-list" class="recipe-container">
+            </div>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Resep Nusantara.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
